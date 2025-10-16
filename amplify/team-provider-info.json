@@ -1,0 +1,26 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-reacttest-dev-67393-authRole",
+      "UnauthRoleArn": "arn:aws:iam::333861695782:role/amplify-reacttest-dev-67393-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::333861695782:role/amplify-reacttest-dev-67393-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-reacttest-dev-67393-deployment",
+      "UnauthRoleName": "amplify-reacttest-dev-67393-unauthRole",
+      "StackName": "amplify-reacttest-dev-67393",
+      "StackId": "arn:aws:cloudformation:us-east-1:333861695782:stack/amplify-reacttest-dev-67393/16eebcf0-aa47-11f0-94b0-0e7f00df95e3",
+      "AmplifyAppId": "d2mus646454b1a"
+    },
+    "categories": {
+      "function": {
+        "graphQlLambdaAuthorizerd523d1aa": {
+          "deploymentBucketName": "amplify-reacttest-dev-67393-deployment",
+          "s3Key": "amplify-builds/graphQlLambdaAuthorizerd523d1aa-396f4351765870617853-build.zip"
+        }
+      },
+      "api": {
+        "reacttest": {}
+      }
+    }
+  }
+}
